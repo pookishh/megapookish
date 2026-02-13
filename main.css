@@ -1,0 +1,30 @@
+body {
+    background-color: black;
+}
+header {
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.penis {
+    padding: 20px;
+}
+
+.lev {
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center; }
+
+.lev {
+    display: flex;
+    justify-content: space-between;
+}
+li {
+    font-style: italic;
+}
+.baba{
+    border-radius: 15px;
+}
